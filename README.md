@@ -63,6 +63,7 @@
 | --- | --- |
 | [**lichess-review**](https://github.com/Ammar20102346/lichess-review) | Browser extension prototype that adds move-review badges and destination-square highlights to Lichess analysis boards. |
 | [**custom-bar**](https://github.com/Ammar20102346/custom-bar) | Custom minimal animated floating bar for Hyprland + Quickshell with a Lua controller, Pywal theming, popouts, wallpaper selector, setup wizard and system monitor. |
+| [**butter-toy**](https://github.com/Ammar20102346/butter-toy) | Soft, squishy 3D butter stick for Hyprland/Wayland in Rust: poke, knead, bend, catch mid-air, throw, jelly wobble and melted-butter smears. Open source, MIT, ~11 MB idle RAM and 0% idle CPU. |
 | [**mangayomi-extensions**](https://github.com/Ammar20102346/mangayomi-extensions) | Fork: public source extensions for the Mangayomi app. |
 
 ## Toolbox
